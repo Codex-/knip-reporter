@@ -15,7 +15,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0 # Needed to compare new build to existing
-      - uses: jdx/mise-action@b44d12e7d0d8ee7461bb893e1b1993500433185b # v5
+      - uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5
       - run: pnpm i
       # Anything feeding the bundle counts, not just dist/ itself, otherwise a
       # src/ only change lands with a stale dist/ that the release build rejects.
